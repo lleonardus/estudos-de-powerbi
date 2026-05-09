@@ -1,0 +1,1 @@
+Repositório criado para guardar meus estudos sobre conceitos relacionados ao Power BI.
